@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: Main
+Implementation-Title: Multi-Agent Maze Chase Simulation
+Implementation-Version: 1.0
+
