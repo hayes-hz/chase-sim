@@ -1,5 +1,7 @@
 # 多线程智能体追捕仿真系统
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > Java 程序课程设计（2026-2027-1）
 > 多线程并发 · 共享记忆协作 · 寻路算法 · 对局数据统计
 
